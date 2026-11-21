@@ -1,4 +1,14 @@
-This plugin moves idle players to the readyroom.
+# Natural Selection AMXMODX Ready Room Plugin
+
+```mermaid
+flowchart LR
+    A[Combat Map] 
+    A -- Idle 150 sec  --> B
+    B[Ready Room]
+
+```
+
+This **AMXMODX** plugin moves idle players to the readyroom in HLNS.
 Does not apply to bots, admins and spectators.
 
 Needs compiling from SMA to .amxx with AMXX studio.
@@ -17,4 +27,3 @@ By default the idle time is 150 sec.
 ## Support
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E6Z42AUOBQ)
-
