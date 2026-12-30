@@ -27,3 +27,7 @@ By default the idle time is 150 sec.
 ## Support
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E6Z42AUOBQ)
+
+<a href="https://www.gametracker.com/server_info/195.191.222.137:27015/" target="_blank"><img src="https://cache.gametracker.com/server_info/195.191.222.137:27015/b_560_95_1.png" border="0" width="560" height="95" alt=""/></a>
+
+<a href="https://www.gametracker.com/server_info/195.191.222.137:27016/" target="_blank"><img src="https://cache.gametracker.com/server_info/195.191.222.137:27016/b_560_95_1.png" border="0" width="560" height="95" alt=""/></a>
